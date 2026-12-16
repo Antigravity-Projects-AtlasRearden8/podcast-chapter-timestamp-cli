@@ -1,0 +1,6 @@
+Problem: Independent podcasters jot down rough chapter notes while editing (e.g. "0:00 Intro", "4:5 Guest Q&A", "1:2:30 Wrap up") and then have to manually reformat timestamps, pad zeros, sort out-of-order entries, and convert them into different formats for YouTube/Spotify show notes, Podcasting 2.0 JSON chapters, and Podlove XML.
+Who: Independent podcasters, solo educators, and video-podcast creators publishing episodes across Apple Podcasts, Spotify, YouTube, and RSS feeds.
+Today: They hand-edit timestamps in a text editor or spreadsheet, copy-paste into web forms, and often hit silent player rejections when a timestamp is missing leading zeros, out of order, or formatted inconsistently.
+Alternatives: (1) Online chapter generators like PodcastChapters.io or web-based JSON/XML converters, which require uploading notes to a browser and don't batch-convert from a local plain-text file; (2) Full DAWs like Audacity or Descript, which are heavy GUI apps rather than a quick local CLI for plain-text notes.
+Why this wins: A zero-dependency local Python CLI that reads a plain-text chapter list (or stdin), normalizes and validates timestamps (catching out-of-order or duplicate times), and outputs ready-to-paste show notes, Podcasting 2.0 JSON, or Podlove Simple Chapters XML in one command.
+VERDICT: BUILD

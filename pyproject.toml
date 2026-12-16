@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "podcast-chapters"
+version = "0.1.0"
+description = "Convert plain-text chapter lists and timestamps into podcast chapter formats (show notes, Podcasting 2.0 JSON, Podlove XML, WebVTT)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+podcast-chapters = "podcast_chapters.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
